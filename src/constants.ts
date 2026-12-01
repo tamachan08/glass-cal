@@ -25,11 +25,11 @@ export const MATERIAL_DB: Record<string, { price: number; thick: GlassThickness;
     "G5": { price: 6800, thick: 5, label: 'スリガラス 5mm (G5)' },
 
     // --- 高透過・タペガラス (旧FTA) ---
-    "OPT3": { price: 10000, thick: 3, label: '高透過ガラス 3mm (OPT3)' },
-    "OPT5": { price: 13500, thick: 5, label: '高透過ガラス 5mm (OPT5)' },
-    "OPT6": { price: 16200, thick: 6, label: '高透過ガラス 6mm (OPT6)' },
-    "OPT8": { price: 21600, thick: 8, label: '高透過ガラス 8mm (OPT8)' },
-    "OPT10": { price: 27000, thick: 10, label: '高透過ガラス 10mm (OPT10)' },
+    "OPT3": { price: 11000, thick: 3, label: '高透過ガラス 3mm (OPT3)' },
+    "OPT5": { price: 15000, thick: 5, label: '高透過ガラス 5mm (OPT5)' },
+    "OPT6": { price: 18000, thick: 6, label: '高透過ガラス 6mm (OPT6)' },
+    "OPT8": { price: 24000, thick: 8, label: '高透過ガラス 8mm (OPT8)' },
+    "OPT10": { price: 30000, thick: 10, label: '高透過ガラス 10mm (OPT10)' },
 
     "FTA5": { price: 14200, thick: 5, label: 'タペガラス 5mm (FTA5)' },
     "FTA6": { price: 16900, thick: 6, label: 'タペガラス 6mm (FTA6)' },
