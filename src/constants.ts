@@ -138,7 +138,7 @@ export const FILM_PRICES: Record<import('./types').FilmType, number> = {
     'tn200': 9100,
     'foglas': 6500,
     'milky': 7500,
-    'iromizu': 15000,
+    'iromizu': 16500,
     'silver18': 7500,
     'smoke35': 7500,
     'gf1111': 8000,
